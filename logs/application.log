@@ -1,0 +1,176 @@
+2026-05-29T13:50:46.415+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Starting It211Hackathon07Application using Java 17.0.12 with PID 3188 (C:\Users\nguye\Desktop\IT211_Hackathon_07\build\classes\java\main started by nguye in C:\Users\nguye\Desktop\IT211_Hackathon_07)
+2026-05-29T13:50:46.419+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : No active profile set, falling back to 1 default profile: "default"
+2026-05-29T13:50:46.462+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-29T13:50:46.481+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-29T13:50:46.943+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-29T13:50:46.983+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 39 ms. Found 1 JPA repository interface.
+2026-05-29T13:50:47.519+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-29T13:50:47.529+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-29T13:50:47.529+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-29T13:50:47.552+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 1070 ms
+2026-05-29T13:50:47.718+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-29T13:50:47.768+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-29T13:50:48.136+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-29T13:50:48.153+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-29T13:50:48.487+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@703a1692
+2026-05-29T13:50:48.487+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-29T13:50:48.535+07:00  WARN 3188 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-29T13:50:48.550+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_hackathon?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: it211_hackathon/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-29T13:50:49.370+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-29T13:50:49.451+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T13:50:49.561+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-29T13:50:49.825+07:00  WARN 3188 --- [IT211_Hackathon_07] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-29T13:50:50.218+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-29T13:50:50.226+07:00  INFO 3188 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Started It211Hackathon07Application in 4.156 seconds (process running for 4.547)
+2026-05-29T13:51:00.772+07:00  INFO 3188 --- [IT211_Hackathon_07] [http-nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-29T13:51:00.772+07:00  INFO 3188 --- [IT211_Hackathon_07] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-29T13:51:00.772+07:00  INFO 3188 --- [IT211_Hackathon_07] [http-nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-29T13:51:00.850+07:00  INFO 3188 --- [IT211_Hackathon_07] [http-nio-8080-exec-1] com.it211_hackathon_07.aop.LoggingAop    : Phuong thuc getRooms duoc goi
+2026-05-29T13:52:59.665+07:00  WARN 3188 --- [IT211_Hackathon_07] [http-nio-8080-exec-7] .w.s.m.s.DefaultHandlerExceptionResolver : Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'POST' is not supported]
+2026-05-29T13:53:42.242+07:00  INFO 3188 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-29T13:53:42.399+07:00  INFO 3188 --- [IT211_Hackathon_07] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-29T13:53:42.402+07:00  INFO 3188 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T13:53:42.405+07:00  INFO 3188 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-29T13:53:42.411+07:00  INFO 3188 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-29T13:53:45.288+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Starting It211Hackathon07Application using Java 17.0.12 with PID 48108 (C:\Users\nguye\Desktop\IT211_Hackathon_07\build\classes\java\main started by nguye in C:\Users\nguye\Desktop\IT211_Hackathon_07)
+2026-05-29T13:53:45.291+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : No active profile set, falling back to 1 default profile: "default"
+2026-05-29T13:53:45.327+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-29T13:53:45.327+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-29T13:53:45.772+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-29T13:53:45.817+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 1 JPA repository interface.
+2026-05-29T13:53:46.284+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-29T13:53:46.296+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-29T13:53:46.296+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-29T13:53:46.325+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 997 ms
+2026-05-29T13:53:46.468+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-29T13:53:46.508+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-29T13:53:46.876+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-29T13:53:46.901+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-29T13:53:47.114+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@7524792e
+2026-05-29T13:53:47.115+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-29T13:53:47.149+07:00  WARN 48108 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-29T13:53:47.170+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_hackathon?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: it211_hackathon/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-29T13:53:47.841+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-29T13:53:47.899+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T13:53:47.987+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-29T13:53:48.188+07:00  WARN 48108 --- [IT211_Hackathon_07] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-29T13:53:48.448+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-29T13:53:48.451+07:00  INFO 48108 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Started It211Hackathon07Application in 3.488 seconds (process running for 3.831)
+2026-05-29T13:55:46.941+07:00  INFO 48108 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-29T13:55:46.941+07:00  INFO 48108 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-29T13:55:46.941+07:00  INFO 48108 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-29T13:55:47.129+07:00  INFO 48108 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] com.it211_hackathon_07.aop.LoggingAop    : Phuong thuc insertRoom duoc goi
+2026-05-29T13:56:18.091+07:00  INFO 48108 --- [IT211_Hackathon_07] [http-nio-8080-exec-3] com.it211_hackathon_07.aop.LoggingAop    : Phuong thuc insertRoom duoc goi
+2026-05-29T13:56:32.232+07:00  INFO 48108 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-29T13:56:32.384+07:00  INFO 48108 --- [IT211_Hackathon_07] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-29T13:56:32.388+07:00  INFO 48108 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T13:56:32.390+07:00  INFO 48108 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-29T13:56:32.398+07:00  INFO 48108 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-29T13:56:34.731+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Starting It211Hackathon07Application using Java 17.0.12 with PID 24100 (C:\Users\nguye\Desktop\IT211_Hackathon_07\build\classes\java\main started by nguye in C:\Users\nguye\Desktop\IT211_Hackathon_07)
+2026-05-29T13:56:34.734+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : No active profile set, falling back to 1 default profile: "default"
+2026-05-29T13:56:34.771+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-29T13:56:34.771+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-29T13:56:35.203+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-29T13:56:35.245+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 33 ms. Found 1 JPA repository interface.
+2026-05-29T13:56:35.702+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-29T13:56:35.712+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-29T13:56:35.713+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-29T13:56:35.741+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 970 ms
+2026-05-29T13:56:35.891+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-29T13:56:35.942+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-29T13:56:36.268+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-29T13:56:36.302+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-29T13:56:36.524+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@af02bd3
+2026-05-29T13:56:36.526+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-29T13:56:36.561+07:00  WARN 24100 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-29T13:56:36.582+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_hackathon?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: it211_hackathon/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-29T13:56:37.249+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-29T13:56:37.299+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T13:56:37.383+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-29T13:56:37.592+07:00  WARN 24100 --- [IT211_Hackathon_07] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-29T13:56:37.901+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-29T13:56:37.905+07:00  INFO 24100 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Started It211Hackathon07Application in 3.498 seconds (process running for 3.834)
+2026-05-29T13:56:44.093+07:00  INFO 24100 --- [IT211_Hackathon_07] [http-nio-8080-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-29T13:56:44.096+07:00  INFO 24100 --- [IT211_Hackathon_07] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-29T13:56:44.097+07:00  INFO 24100 --- [IT211_Hackathon_07] [http-nio-8080-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-05-29T13:56:44.276+07:00  INFO 24100 --- [IT211_Hackathon_07] [http-nio-8080-exec-3] com.it211_hackathon_07.aop.LoggingAop    : Phuong thuc insertRoom duoc goi
+2026-05-29T13:57:04.943+07:00  INFO 24100 --- [IT211_Hackathon_07] [http-nio-8080-exec-9] com.it211_hackathon_07.aop.LoggingAop    : Phuong thuc getRooms duoc goi
+2026-05-29T14:03:53.937+07:00  INFO 24100 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-05-29T14:03:54.069+07:00  INFO 24100 --- [IT211_Hackathon_07] [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-05-29T14:03:54.072+07:00  INFO 24100 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T14:03:54.074+07:00  INFO 24100 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-05-29T14:03:54.080+07:00  INFO 24100 --- [IT211_Hackathon_07] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-05-29T14:03:56.512+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Starting It211Hackathon07Application using Java 17.0.12 with PID 17496 (C:\Users\nguye\Desktop\IT211_Hackathon_07\build\classes\java\main started by nguye in C:\Users\nguye\Desktop\IT211_Hackathon_07)
+2026-05-29T14:03:56.514+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : No active profile set, falling back to 1 default profile: "default"
+2026-05-29T14:03:56.549+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-05-29T14:03:56.550+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-05-29T14:03:56.957+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-29T14:03:57.000+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 35 ms. Found 1 JPA repository interface.
+2026-05-29T14:03:57.462+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 8080 (http)
+2026-05-29T14:03:57.471+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-29T14:03:57.471+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-05-29T14:03:57.511+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 961 ms
+2026-05-29T14:03:57.639+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.jpa                    : HHH008540: Processing PersistenceUnitInfo [name: default]
+2026-05-29T14:03:57.677+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000001: Hibernate ORM core version 7.2.12.Final
+2026-05-29T14:03:58.008+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-29T14:03:58.044+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-29T14:03:58.274+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@1c18ddce
+2026-05-29T14:03:58.274+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-29T14:03:58.317+07:00  WARN 17496 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.deprecation            : HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-29T14:03:58.339+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [jdbc:mysql://localhost:3306/it211_hackathon?createDatabaseIfNotExist=true]
+	Database driver: MySQL Connector/J
+	Database dialect: MySQLDialect
+	Database version: 8.0.46
+	Default catalog/schema: it211_hackathon/undefined
+	Autocommit mode: undefined/unknown
+	Isolation level: REPEATABLE_READ [default REPEATABLE_READ]
+	JDBC fetch size: none
+	Pool: DataSourceConnectionProvider
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-29T14:03:59.017+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] org.hibernate.orm.core                   : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-29T14:03:59.066+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-29T14:03:59.184+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] o.s.d.j.r.query.QueryEnhancerFactories   : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-05-29T14:03:59.419+07:00  WARN 17496 --- [IT211_Hackathon_07] [restartedMain] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-29T14:03:59.835+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 8080 (http) with context path '/'
+2026-05-29T14:03:59.840+07:00  INFO 17496 --- [IT211_Hackathon_07] [restartedMain] c.i.It211Hackathon07Application          : Started It211Hackathon07Application in 3.638 seconds (process running for 3.96)
+2026-05-29T14:04:25.280+07:00  INFO 17496 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-29T14:04:25.283+07:00  INFO 17496 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-29T14:04:25.283+07:00  INFO 17496 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-05-29T14:04:25.454+07:00  INFO 17496 --- [IT211_Hackathon_07] [http-nio-8080-exec-2] com.it211_hackathon_07.aop.LoggingAop    : Phuong thuc updateRoom duoc goi
+2026-05-29T14:05:02.944+07:00  WARN 17496 --- [IT211_Hackathon_07] [http-nio-8080-exec-1] c.i.advice.RoomControllerAdvice          : Loi: {roomNumber=So phong khong duoc de trong}
+2026-05-29T14:05:02.956+07:00  WARN 17496 --- [IT211_Hackathon_07] [http-nio-8080-exec-1] .m.m.a.ExceptionHandlerExceptionResolver : Resolved [org.springframework.web.bind.MethodArgumentNotValidException: Validation failed for argument [1] in public org.springframework.http.ResponseEntity<com.it211_hackathon_07.model.dto.response.ApiDataResponse<com.it211_hackathon_07.model.dto.response.RoomDTOResponse>> com.it211_hackathon_07.controller.RoomController.updateRoom(java.lang.Long,com.it211_hackathon_07.model.dto.request.RoomDTORequest): [Field error in object 'roomDTORequest' on field 'roomNumber': rejected value [null]; codes [NotNull.roomDTORequest.roomNumber,NotNull.roomNumber,NotNull.java.lang.String,NotNull]; arguments [org.springframework.context.support.DefaultMessageSourceResolvable: codes [roomDTORequest.roomNumber,roomNumber]; arguments []; default message [roomNumber]]; default message [So phong khong duoc de trong]] ]
